@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Edit Data Produk - Portofolio Riswan</title>
+    <title>Edi Produk Riswan</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body style="background: lightgray">
@@ -64,7 +64,6 @@
                                         <label class="font-weight-bold">STOK</label>
                                         <input type="number" class="form-control @error('stock') is-invalid @enderror" name="stock" value="{{ old('stock', $produk->stock) }}" placeholder="Masukkan Stok Produk">
                                     
-                                        <!-- error message untuk stock -->
                                         @error('stock')
                                             <div class="alert alert-danger mt-2">
                                                 {{ $message }}

@@ -32,6 +32,18 @@ class ProdukController extends Controller
     }
 
     /**
+     * show
+     *
+     * @param  mixed $id
+     * @return View
+     */
+    public function show(string $id): View
+    {
+        $produk = Produk::findOrFail($id);
+        return view('produk.show', compact('produk'));
+    }
+
+    /**
      * store
      *
      * @param  mixed $request
@@ -58,7 +70,6 @@ class ProdukController extends Controller
             'stock'          => $request->stock
         ]);
 
-        //redirect to index
         return redirect()->route('produk.index')->with(['success' => 'Data Berhasil Disimpan!']);
     }
 
